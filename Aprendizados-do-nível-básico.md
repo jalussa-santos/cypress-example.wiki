@@ -1,13 +1,29 @@
-Aprendizados relacionados ao [projeto de nível básico](https://github.com/jalussa-santos/cypress-example/projects/1)
+# Aprendizados relacionados ao [projeto de nível básico](https://github.com/jalussa-santos/cypress-example/projects/1)
 
 ## Instalação e Setup inicial
 
-### gitignore
+### Configurações gitignore
 No arquivo ``.gitignore`` foram incluídos os arquivos:
 *  DS_Store - contém algumas informações da máquina local
 *  cypress/screenshots/ - contém os prints das falhas que ocorrem durante a execução na máquina local
 * cypress/videos/ - contém os vídeos gravados durante a execução na máquina local
 * node_modules/ - contém o cypress e suas dependências
 
-### Pré-requisitos:
-* 
+### Configurações para execução do cypress:
+
+#### - NodeJS e NPM
+> Conjunto de ferramentas para execução do JavaScript
+
+* Baixar a versão mais atual do [NodeJS](https://nodejs.org/en/)
+
+* Execute no terminar, o comando para verificar a versão mais recente instalada na máquina
+```
+node -v && npm -v
+```
+
+### Configurações gerais:
+#### - IDE
+* Utilize a IDE de sua preferência, neste caso, estou usando o [Visual Studio Code ](https://code.visualstudio.com/)
+
+
+
