@@ -14,12 +14,17 @@ No arquivo ``.gitignore`` foram incluídos os arquivos:
 #### - NodeJS e NPM
 > Conjunto de ferramentas para execução do JavaScript
 
-* Baixar a versão mais atual do [NodeJS](https://nodejs.org/en/)
+* Baixe e instale a versão mais atual do [NodeJS](https://nodejs.org/en/)
 
-* Execute no terminar, o comando para verificar a versão mais recente instalada na máquina
+* Execute no terminal, o comando para verificar a versão mais recente instalada na máquina
 ```
 node -v && npm -v
 ```
+* Execute no terminal, o comando para instalar o cypress
+```
+npm install cypress --dev
+```
+
 
 ### Configurações gerais:
 #### - IDE
