@@ -7,6 +7,7 @@
 
 
 Fontes utilizadas:
-[TAU - Cypress tutorial](https://testautomationu.applitools.com/cypress-tutorial/)
-[UDEMY - Testes automatizados com cypress basico](https://www.udemy.com/course/testes-automatizados-com-cypress-basico)
+
+* [TAU - Cypress tutorial](https://testautomationu.applitools.com/cypress-tutorial/)
+* [UDEMY - Testes automatizados com cypress basico](https://www.udemy.com/course/testes-automatizados-com-cypress-basico)
 
