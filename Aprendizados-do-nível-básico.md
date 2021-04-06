@@ -9,7 +9,11 @@ No arquivo ``.gitignore`` foram incluídos os arquivos:
 * cypress/videos/ - contém os vídeos gravados durante a execução na máquina local
 * node_modules/ - contém o cypress e suas dependências
 
-### Configurações para execução do cypress:
+### Tecnologias para execução do cypress:
+
+#### - JavaScript (JS)
+> Linguagem de programação
+* Veja mais sobre em [JavaScript Tutoriais](https://developer.mozilla.org/pt-BR/docs/Web/JavaScript)
 
 #### - NodeJS e NPM
 > Conjunto de ferramentas para execução do JavaScript
@@ -20,6 +24,10 @@ No arquivo ``.gitignore`` foram incluídos os arquivos:
 ```
 node -v && npm -v
 ```
+
+#### - Cypress
+> Ferramenta de automação de testes em JavaScript
+
 * Execute no terminal, o comando para instalar o cypress
 ```
 npm install cypress --dev
