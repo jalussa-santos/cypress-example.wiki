@@ -40,7 +40,7 @@ npm install cypress --dev
 ```
 
 #### - Mocha
-> Ferramenta para escrita e execução de testes JavaScrpit integrado ao Cypress 
+> Ferramenta para escrita e execução de testes JavaScript integrado ao Cypress 
 
 * Veja mais em [Mocha](https://mochajs.org/) e [Pacote de ferramentas Cypress](https://docs.cypress.io/guides/references/bundled-tools#Mocha)
 
