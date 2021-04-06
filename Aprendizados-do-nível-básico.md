@@ -48,5 +48,7 @@ npm install cypress --dev
 #### - IDE
 * Utilize a IDE de sua preferência, neste caso, estou usando o [Visual Studio Code](https://code.visualstudio.com/)
 
+## Comandos
 
-
+### Acessar URL
+* [Visit](https://docs.cypress.io/api/commands/visit)
