@@ -16,14 +16,20 @@ No arquivo ``.gitignore`` foram incluídos os arquivos:
 * Veja mais sobre em [JavaScript Tutoriais](https://developer.mozilla.org/pt-BR/docs/Web/JavaScript)
 
 #### - NodeJS e NPM
-> Conjunto de ferramentas para execução do JavaScript
+> Conjunto de ferramentas para execução do JavaScript. 
+> NodeJS - Executa códigos JavaScript no backend/servidor e frontend/interface
+> NPM - Gerenciador de pacotes para a linguagem de programação JavaScript integrado ao NodeJS
 
-* Baixe e instale a versão mais atual do [NodeJS](https://nodejs.org/en/)
+* Baixe e instale a versão mais atual do [Download NodeJS](https://nodejs.org/pt-br/download/)
 
 * Execute no terminal, o comando para verificar a versão mais recente instalada na máquina
+
 ```
 node -v && npm -v
 ```
+* Veja mais sobre a ferramenta em [NodeJS](https://nodejs.org/pt-br/about/)
+
+
 
 #### - Cypress
 > Ferramenta de automação de testes em JavaScript
@@ -33,10 +39,14 @@ node -v && npm -v
 npm install cypress --dev
 ```
 
+#### - Mocha
+> Ferramenta para escrita e execução de testes JavaScrpit integrado ao Cypress 
+
+* Veja mais em [Mocha](https://mochajs.org/) e [Pacote de ferramentas Cypress](https://docs.cypress.io/guides/references/bundled-tools#Mocha)
 
 ### Configurações gerais:
 #### - IDE
-* Utilize a IDE de sua preferência, neste caso, estou usando o [Visual Studio Code ](https://code.visualstudio.com/)
+* Utilize a IDE de sua preferência, neste caso, estou usando o [Visual Studio Code](https://code.visualstudio.com/)
 
 
 
