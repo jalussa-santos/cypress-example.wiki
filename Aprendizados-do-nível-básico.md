@@ -22,7 +22,7 @@ No arquivo ``.gitignore`` foram incluídos os arquivos:
 
 * Baixe e instale a versão mais atual do [Download NodeJS](https://nodejs.org/pt-br/download/)
 
-* Execute no terminal, o comando para verificar a versão mais recente instalada na máquina
+* Execute no terminal o comando para verificar a versão mais recente instalada na máquina
 
 ```
 node -v && npm -v
@@ -34,7 +34,7 @@ node -v && npm -v
 #### - Cypress
 > Ferramenta de automação de testes em JavaScript
 
-* Execute no terminal, o comando para instalar o cypress
+* Execute no terminal o comando para instalar o cypress
 ```
 npm install cypress --dev
 ```
