@@ -51,4 +51,5 @@ npm install cypress --dev
 ## Comandos
 
 ### Acessar URL
-* [Visit](https://docs.cypress.io/api/commands/visit)
+* [cy.visit](https://docs.cypress.io/api/commands/visit)
+* [cy.get](https://docs.cypress.io/api/commands/get)
