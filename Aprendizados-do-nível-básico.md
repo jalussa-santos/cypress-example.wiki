@@ -63,3 +63,6 @@ npm install cypress --dev
 
 ### Testes exclusivos
 * [only](https://mochajs.org/#exclusive-tests)
+
+### Pré-condição e pós-condição de testes
+* [before(), after(), beforeEach() e afterEach()](https://mochajs.org/#hooks)
