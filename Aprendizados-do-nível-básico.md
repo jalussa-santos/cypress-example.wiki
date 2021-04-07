@@ -48,10 +48,18 @@ npm install cypress --dev
 #### - IDE
 * Utilize a IDE de sua preferência, neste caso, estou usando o [Visual Studio Code](https://code.visualstudio.com/)
 
-## Comandos
+## Comandos Cypress
 
 ### Acessar URL
 * [cy.visit](https://docs.cypress.io/api/commands/visit)
 
 ### Preencher campo de texto
 * [cy.get](https://docs.cypress.io/api/commands/get)
+
+## Comandos Mocha
+
+### Estrutura BDD
+* [BDD](https://mochajs.org/#bdd)
+
+### Testes exclusivos
+* [only](https://mochajs.org/#exclusive-tests)
