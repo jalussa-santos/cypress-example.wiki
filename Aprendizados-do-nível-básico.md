@@ -51,10 +51,10 @@ npm install cypress --dev
 ## Comandos Cypress
 
 #### Acessar URL
-* [cy.visit](https://docs.cypress.io/api/commands/visit)
+* [cy.visit()](https://docs.cypress.io/api/commands/visit)
 
 #### Preencher campo de texto
-* [cy.get](https://docs.cypress.io/api/commands/get)
+* [cy.get()](https://docs.cypress.io/api/commands/get)
 
 ## Comandos Mocha
 
@@ -62,7 +62,7 @@ npm install cypress --dev
 * [BDD](https://mochajs.org/#bdd)
 
 #### Testes exclusivos
-* [only](https://mochajs.org/#exclusive-tests)
+* [only()](https://mochajs.org/#exclusive-tests)
 
 #### Pré-condição e pós-condição de testes
 * [before(), after(), beforeEach() e afterEach()](https://mochajs.org/#hooks)
