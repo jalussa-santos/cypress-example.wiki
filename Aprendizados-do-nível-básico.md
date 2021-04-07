@@ -53,5 +53,5 @@ npm install cypress --dev
 ### Acessar URL
 * [cy.visit](https://docs.cypress.io/api/commands/visit)
 
-### Preencher campo
+### Preencher campo de texto
 * [cy.get](https://docs.cypress.io/api/commands/get)
