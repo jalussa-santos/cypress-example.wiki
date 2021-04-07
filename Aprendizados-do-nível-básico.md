@@ -2,23 +2,23 @@
 
 ## Instalação e Setup inicial
 
-### Configurações gitignore
+#### Configurações gitignore
 No arquivo ``.gitignore`` foram incluídos os arquivos:
 *  DS_Store - contém algumas informações da máquina local
 *  cypress/screenshots/ - contém os prints das falhas que ocorrem durante a execução na máquina local
 * cypress/videos/ - contém os vídeos gravados durante a execução na máquina local
 * node_modules/ - contém o cypress e suas dependências
 
-### Tecnologias para execução do cypress:
+#### Tecnologias para execução do cypress:
 
-#### - JavaScript (JS)
-> Linguagem de programação
+##### - JavaScript (JS)
+> ##### Linguagem de programação
 * Veja mais sobre em [JavaScript Tutoriais](https://developer.mozilla.org/pt-BR/docs/Web/JavaScript)
 
-#### - NodeJS e NPM
-> Conjunto de ferramentas para execução do JavaScript. 
-> NodeJS - Executa códigos JavaScript no backend/servidor e frontend/interface
-> NPM - Gerenciador de pacotes para a linguagem de programação JavaScript integrado ao NodeJS
+##### - NodeJS e NPM
+> ##### Conjunto de ferramentas para execução do JavaScript. 
+> ##### NodeJS - Executa códigos JavaScript no backend/servidor e frontend/interface.
+> ##### NPM - Gerenciador de pacotes para a linguagem de programação JavaScript integrado ao NodeJS
 
 * Baixe e instale a versão mais atual do [Download NodeJS](https://nodejs.org/pt-br/download/)
 
@@ -31,38 +31,38 @@ node -v && npm -v
 
 
 
-#### - Cypress
-> Ferramenta de automação de testes em JavaScript
+##### - Cypress
+> ##### Ferramenta de automação de testes em JavaScript
 
 * Execute no terminal o comando para instalar o cypress
 ```
 npm install cypress --dev
 ```
 
-#### - Mocha
-> Ferramenta para escrita e execução de testes JavaScript integrado ao Cypress 
+##### - Mocha
+> ##### Ferramenta para escrita e execução de testes JavaScript integrado ao Cypress 
 
 * Veja mais em [Mocha](https://mochajs.org/) e [Pacote de ferramentas Cypress](https://docs.cypress.io/guides/references/bundled-tools#Mocha)
 
-### Configurações gerais:
-#### - IDE
+#### Configurações gerais:
+##### - IDE
 * Utilize a IDE de sua preferência, neste caso, estou usando o [Visual Studio Code](https://code.visualstudio.com/)
 
 ## Comandos Cypress
 
-### Acessar URL
+#### Acessar URL
 * [cy.visit](https://docs.cypress.io/api/commands/visit)
 
-### Preencher campo de texto
+#### Preencher campo de texto
 * [cy.get](https://docs.cypress.io/api/commands/get)
 
 ## Comandos Mocha
 
-### Estrutura BDD
+#### Estrutura BDD
 * [BDD](https://mochajs.org/#bdd)
 
-### Testes exclusivos
+#### Testes exclusivos
 * [only](https://mochajs.org/#exclusive-tests)
 
-### Pré-condição e pós-condição de testes
+#### Pré-condição e pós-condição de testes
 * [before(), after(), beforeEach() e afterEach()](https://mochajs.org/#hooks)
