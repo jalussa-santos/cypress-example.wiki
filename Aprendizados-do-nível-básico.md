@@ -65,6 +65,10 @@ npm install cypress --dev
 * [cy.get()](https://docs.cypress.io/api/commands/get) - Obtém o elemento
 * [.check()](https://docs.cypress.io/api/commands/check) - Marcar opção
 
+#### Interagir com elemento do tipo checkbox
+* [cy.get()](https://docs.cypress.io/api/commands/get) - Obtém o elemento
+* [.check()](https://docs.cypress.io/api/commands/check) - Marcar opção
+* [.uncheck()](https://docs.cypress.io/api/commands/uncheck) - Desmarcar opção
 
 ## Comandos Mocha
 
