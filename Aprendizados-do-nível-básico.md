@@ -70,6 +70,12 @@ npm install cypress --dev
 * [.check()](https://docs.cypress.io/api/commands/check) - Marcar opção
 * [.uncheck()](https://docs.cypress.io/api/commands/uncheck) - Desmarcar opção
 
+#### Criar assertions
+* [cy.get()](https://docs.cypress.io/api/commands/get) - Obtém o elemento
+* [.as()](https://docs.cypress.io/api/commands/as) - Criar alias para não duplicar código
+* [.should()](https://docs.cypress.io/api/commands/should) - Criar afirmação
+* Mais sobre [assertions](https://docs.cypress.io/guides/references/assertions#Common-Assertions)
+
 ## Comandos Mocha
 
 #### Estrutura BDD
