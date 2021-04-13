@@ -54,7 +54,14 @@ npm install cypress --dev
 * [cy.visit()](https://docs.cypress.io/api/commands/visit)
 
 #### Preencher campo de texto
-* [cy.get()](https://docs.cypress.io/api/commands/get)
+* [cy.get()](https://docs.cypress.io/api/commands/get) - Obtém o elemento
+* [.type()](https://docs.cypress.io/api/commands/type) - Digitar em um elemento
+
+#### Interagir com elemento do tipo select
+* [cy.get()](https://docs.cypress.io/api/commands/get) - Obtém o elemento
+* [.select()](https://docs.cypress.io/api/commands/select) - Selecionar opção
+
+
 
 ## Comandos Mocha
 
