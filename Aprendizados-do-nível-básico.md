@@ -61,6 +61,9 @@ npm install cypress --dev
 * [cy.get()](https://docs.cypress.io/api/commands/get) - Obtém o elemento
 * [.select()](https://docs.cypress.io/api/commands/select) - Selecionar opção
 
+#### Interagir com elemento do tipo ratiobutton
+* [cy.get()](https://docs.cypress.io/api/commands/get) - Obtém o elemento
+* [.check()](https://docs.cypress.io/api/commands/check) - Marcar opção
 
 
 ## Comandos Mocha
