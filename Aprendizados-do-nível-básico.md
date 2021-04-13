@@ -76,6 +76,10 @@ npm install cypress --dev
 * [.should()](https://docs.cypress.io/api/commands/should) - Criar afirmação
 * Mais sobre [assertions](https://docs.cypress.io/guides/references/assertions#Common-Assertions)
 
+#### Limpar valor do campo
+* [cy.get()](https://docs.cypress.io/api/commands/get) - Obtém o elemento
+* [.clear()](https://docs.cypress.io/api/commands/clear) - Limpar valor do campo
+
 ## Comandos Mocha
 
 #### Estrutura BDD
