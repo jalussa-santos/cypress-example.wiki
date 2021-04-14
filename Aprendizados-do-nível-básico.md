@@ -87,6 +87,10 @@ npm install cypress --dev
 * [cy.get()](https://docs.cypress.io/api/commands/get) - Obtém o elemento
 * [.click()](https://docs.cypress.io/api/commands/click) - Marcar/Desmarcar opção
 
+#### Comandos/Funções/Métodos customizados
+* [Cypress.Commands.add()](https://docs.cypress.io/api/cypress-api/custom-commands) 
+* Veja mais em [Pare de usar page objects](https://www.cypress.io/blog/2019/01/03/stop-using-page-objects-and-start-using-app-actions/)
+
 ## Comandos Mocha
 
 #### Estrutura BDD
