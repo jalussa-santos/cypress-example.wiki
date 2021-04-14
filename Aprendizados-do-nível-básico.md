@@ -101,3 +101,8 @@ npm install cypress --dev
 
 #### Pré-condição e pós-condição de testes
 * [before(), after(), beforeEach() e afterEach()](https://mochajs.org/#hooks)
+
+## Tipos de testes
+
+#### Teste end-to-end
+* Teste ponta a ponta para validar o comportamento do fluxo completo
