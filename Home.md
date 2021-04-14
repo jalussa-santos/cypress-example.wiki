@@ -10,4 +10,5 @@ Fontes utilizadas:
 
 * [TAU - Cypress tutorial](https://testautomationu.applitools.com/cypress-tutorial/)
 * [UDEMY - Testes automatizados com cypress basico](https://www.udemy.com/course/testes-automatizados-com-cypress-basico)
+* [CYPRESS - Docs](https://docs.cypress.io/)
 
