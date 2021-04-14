@@ -64,11 +64,14 @@ npm install cypress --dev
 #### Interagir com elemento do tipo ratiobutton
 * [cy.get()](https://docs.cypress.io/api/commands/get) - Obtém o elemento
 * [.check()](https://docs.cypress.io/api/commands/check) - Marcar opção
+* [.uncheck()](https://docs.cypress.io/api/commands/uncheck) - Desmarcar opção
+* [.click()](https://docs.cypress.io/api/commands/click) - Marcar/Desmarcar opção
 
 #### Interagir com elemento do tipo checkbox
 * [cy.get()](https://docs.cypress.io/api/commands/get) - Obtém o elemento
 * [.check()](https://docs.cypress.io/api/commands/check) - Marcar opção
 * [.uncheck()](https://docs.cypress.io/api/commands/uncheck) - Desmarcar opção
+* [.click()](https://docs.cypress.io/api/commands/click) - Marcar/Desmarcar opção
 
 #### Criar assertions
 * [cy.get()](https://docs.cypress.io/api/commands/get) - Obtém o elemento
@@ -79,6 +82,10 @@ npm install cypress --dev
 #### Limpar valor do campo
 * [cy.get()](https://docs.cypress.io/api/commands/get) - Obtém o elemento
 * [.clear()](https://docs.cypress.io/api/commands/clear) - Limpar valor do campo
+
+#### Interagir com button
+* [cy.get()](https://docs.cypress.io/api/commands/get) - Obtém o elemento
+* [.click()](https://docs.cypress.io/api/commands/click) - Marcar/Desmarcar opção
 
 ## Comandos Mocha
 
