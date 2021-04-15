@@ -111,4 +111,19 @@ npm install cypress --dev
 
 #### Configurações Github Actions
 
+* Clicar na opção ```Actions``` do repositório
+* Clicar em ```Set up this workflow``` do **Node.JS**
+* No arquivo, ajustar a versão do node que deseja usar  
+```
+strategy:
+      matrix:
+        node-version: [10.x, 12.x, 14.x, 15.x]
+```
+* No arquivo ajustar os comandos ```run``` para 
+```
+- run: npm install
+- run: npm run test
+```
+* Detalhes do arquivo:
+
 #### Configurações Gitlab-CI
