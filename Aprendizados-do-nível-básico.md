@@ -106,3 +106,9 @@ npm install cypress --dev
 
 #### Teste end-to-end
 * Teste ponta a ponta para validar o comportamento do fluxo completo
+
+## Integração contínua
+
+#### Configurações Github Actions
+
+#### Configurações Gitlab-CI
