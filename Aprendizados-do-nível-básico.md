@@ -180,5 +180,9 @@ strategy:
    ```   
        - run: npm run test
    ```
+* Veja mais em:
+   * [Cypress - Continuous Integration com Github Actions](https://docs.cypress.io/guides/continuous-integration/github-actions#Basic-Setup)
+   * [cypress-io/github-action](https://github.com/marketplace/actions/cypress-io) 
+   * [Canal Agilizei - Cypress Dashboard e Github Actions](https://www.youtube.com/watch?v=QKeuTv3UH2M)
 
 #### Configurações Gitlab-CI
