@@ -186,3 +186,38 @@ strategy:
    * [Canal Agilizei - Cypress Dashboard e Github Actions](https://www.youtube.com/watch?v=QKeuTv3UH2M)
 
 #### Configurações Gitlab-CI
+
+* Detalhes do arquivo:
+
+   * Configuração da máquina onde será executado o cypress
+   
+   ```
+   image: 'cypress/base'
+   ```
+   
+   * Configuração dos estágios
+   
+   ```
+   stages:
+     - e2e
+   ```
+   
+   * Configuração do job
+   
+   ```
+   end-to-end testing:
+     stage: e2e
+   ```  
+   
+   * Configuração para instalação das dependências configurados no ```package.json``` durante a execução do job
+   
+   ```
+   script:
+    - npm install
+   ```
+   
+   * Configuração para execução dos testes durante a execução do job
+   
+   ```   
+       - run: npm run test
+   ```
