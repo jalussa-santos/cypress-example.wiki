@@ -126,4 +126,59 @@ strategy:
 ```
 * Detalhes do arquivo:
 
+   * Nome do Workflow
+
+   ```
+   name: Cypress Example CI
+   ```
+   * Definição de quando o workflow será executado
+
+   ```
+   on:
+   push:
+   	branches: [ main ]
+   pull_request:
+   	branches: [ main ]
+   ```
+
+   * Configuração da máquina onde será executado o cypress
+   
+   ```
+   jobs:
+     build:
+   
+       runs-on: ubuntu-latest
+   ```
+   
+   * Configuração da versão do node 
+   
+   ```
+       strategy:
+         matrix:
+           node-version: [15.x]
+   ```
+   
+   * Configuração para checkout do código e uso node configurado no passo acima 
+   
+   ```
+       steps:
+       - uses: actions/checkout@v2
+       - name: Use Node.js ${{ matrix.node-version }}
+         uses: actions/setup-node@v2
+         with:
+           node-version: ${{ matrix.node-version }}
+   ```
+   
+   * Configuração para instalação das dependências configurados no ```package.json``` 
+   
+   ```
+       - run: npm install
+   ```
+   
+   * Configuração para execução dos testes
+   
+   ```   
+       - run: npm run test
+   ```
+
 #### Configurações Gitlab-CI
