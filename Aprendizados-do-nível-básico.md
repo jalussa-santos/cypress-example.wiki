@@ -185,7 +185,7 @@ strategy:
    * [cypress-io/github-action](https://github.com/marketplace/actions/cypress-io) 
    * [Canal Agilizei - Cypress Dashboard e Github Actions](https://www.youtube.com/watch?v=QKeuTv3UH2M)
 
-#### Adicionando selo de status de fluxo de trabalho
+#### Adicionando selo de status de fluxo de trabalho no Github Actions
 
 * Veja mais informações em [Adicionar um selo de status de fluxo de trabalho](https://docs.github.com/pt/actions/managing-workflow-runs/adding-a-workflow-status-badge)
 
