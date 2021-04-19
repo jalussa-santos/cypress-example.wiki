@@ -13,5 +13,5 @@
 
 ## Comandos Cypress
 
-#### Acessar URL local quando ```baseUrl``` é setada
-* [cy.visit()](https://docs.cypress.io/api/commands/visit#Web-Server)
+#### Acessar URL local quando ```baseUrl``` é setada no arquivo ```cypress.json```
+* [{ baseUrl: null }](https://docs.cypress.io/api/commands/visit#Visit-local-file-when-baseUrl-is-set)
