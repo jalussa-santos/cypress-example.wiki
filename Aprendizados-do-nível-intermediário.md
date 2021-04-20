@@ -11,7 +11,10 @@
 
 * Veja mais sobre em [Obtenha o Docker](https://docs.docker.com/get-docker/)
 
-## Comandos Cypress
+## Integração contínua
 
-#### Acessar URL local quando ```baseUrl``` é setada no arquivo ```cypress.json```
-* [{ baseUrl: null }](https://docs.cypress.io/api/commands/visit#Visit-local-file-when-baseUrl-is-set)
+##### - Alterando a baseUrl via linha de comando
+
+* Veja mais em [Como mudar a baseUrl via linha de comando com Cypress](https://talkingabouttesting.com/2021/03/26/como-mudar-a-baseurl-via-linha-de-comando-com-cypress/)
+
+
