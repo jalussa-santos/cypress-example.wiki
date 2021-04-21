@@ -17,4 +17,8 @@
 
 * Veja mais em [Como mudar a baseUrl via linha de comando com Cypress](https://talkingabouttesting.com/2021/03/26/como-mudar-a-baseurl-via-linha-de-comando-com-cypress/)
 
+## Comandos Cypress
 
+##### - IntelliSense - Autocomplete
+
+* Ver mais em [Autocomplete de código](https://docs.cypress.io/guides/tooling/IDE-integration#Intelligent-Code-Completion)
