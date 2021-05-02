@@ -11,6 +11,15 @@
 
 * Veja mais sobre em [Obtenha o Docker](https://docs.docker.com/get-docker/)
 
+##### - Faker
+> ##### Faker é uma biblioteca que possibilita a geração de uma grande quantidade de dados falsos nos testes de front-end e nos testes de back-end.
+
+* Execute no terminal o comando para instalar a biblioteca faker
+```
+npm i faker -D
+```
+* Veja mais sobre a [biblioteca faker](https://www.npmjs.com/package/faker)
+
 ## Integração contínua
 
 ##### - Alterando a baseUrl via linha de comando
