@@ -28,6 +28,12 @@ npm i faker -D
 
 ## Comandos Cypress
 
-##### - IntelliSense - Autocomplete
+##### IntelliSense - Autocomplete
 
 * Ver mais em [Autocomplete de código](https://docs.cypress.io/guides/tooling/IDE-integration#Intelligent-Code-Completion)
+
+#### Identificando elemento com contains  
+* [cy.contains()](https://docs.cypress.io/api/commands/contains)
+
+#### Identificando a URL da página  
+* [cy.url()](https://docs.cypress.io/api/commands/url)
