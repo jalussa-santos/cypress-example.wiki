@@ -22,9 +22,13 @@ npm i faker -D
 
 ## Integração contínua
 
-##### - Alterando a baseUrl via linha de comando
+##### Alterando a baseUrl via linha de comando
 
 * Veja mais em [Como mudar a baseUrl via linha de comando com Cypress](https://talkingabouttesting.com/2021/03/26/como-mudar-a-baseurl-via-linha-de-comando-com-cypress/)
+
+##### Definindo execução de uma `.spec`
+
+* Veja mais em [Como mudar a baseUrl via linha de comando com Cypress](https://docs.cypress.io/guides/guides/command-line#cypress-run-spec-lt-spec-gt)
 
 ## Comandos Cypress
 
