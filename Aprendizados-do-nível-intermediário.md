@@ -28,7 +28,7 @@ npm i faker -D
 
 ##### Definindo execução de uma `.spec`
 
-* Veja mais em [Como mudar a baseUrl via linha de comando com Cypress](https://docs.cypress.io/guides/guides/command-line#cypress-run-spec-lt-spec-gt)
+* Veja mais em [execute testes especificando um único arquivo](https://docs.cypress.io/guides/guides/command-line#cypress-run-spec-lt-spec-gt)
 
 ## Comandos Cypress
 
