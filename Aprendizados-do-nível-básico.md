@@ -39,6 +39,12 @@ node -v && npm -v
 npm install cypress --dev
 ```
 
+* Como melhor prática, a abordagem recomendada é instalar o Cypress ```npm``` porque:
+   * Cypress é versionado como qualquer outra dependência.
+   * Ele simplifica a execução do Cypress em integração contínua .
+
+* Veja mais sobre a [instalação Cypress](https://docs.cypress.io/guides/getting-started/installing-cypress)
+
 ##### - Mocha
 > ##### Ferramenta para escrita e execução de testes JavaScript integrado ao Cypress 
 
