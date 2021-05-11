@@ -44,6 +44,7 @@ npm install cypress --dev
    * Ele simplifica a execução do Cypress em integração contínua .
 
 * Veja mais sobre a [instalação Cypress](https://docs.cypress.io/guides/getting-started/installing-cypress)
+* Para instalação em ambiente corporativo, veja mais em [Como instalar o cypress na janela usando o arquivo zip se o npm cypress falhar](https://medium.com/@suparnadasen/how-to-install-cypress-in-window-using-zip-file-if-npm-cypress-fails-5007162136e9)
 
 ##### - Mocha
 > ##### Ferramenta para escrita e execução de testes JavaScript integrado ao Cypress 
