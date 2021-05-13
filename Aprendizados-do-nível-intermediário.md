@@ -44,3 +44,9 @@ npm i faker -D
 
 #### Utilizando request do cypress para teste de API
 * [cy.request()](https://docs.cypress.io/api/commands/request)
+
+## Boas práticas
+
+##### Otimizando Testes de GUI
+
+* 
