@@ -41,3 +41,6 @@ npm i faker -D
 
 #### Identificando a URL da página  
 * [cy.url()](https://docs.cypress.io/api/commands/url)
+
+#### Utilizando request do cypress para teste de API
+* [cy.request()](https://docs.cypress.io/api/commands/request)
