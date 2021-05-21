@@ -49,4 +49,4 @@ npm i faker -D
 
 ##### Otimizando Testes de GUI
 
-* 
+* A execução de testes por GUI é sempre mais demorada em relação a execução de testes de API. Durante a execução dos testes de GUI, podemos passar por várias outras GUI, para atender as pré-condições de um determinado teste. Diante disso, para otimizar o tempo de execuções de testes de GUI, como boa prática, pode ser utilizado a execução via APIS para executar as pré-condições
