@@ -45,6 +45,12 @@ npm i faker -D
 #### Utilizando request do cypress para teste de API
 * [cy.request()](https://docs.cypress.io/api/commands/request)
 
+#### Interagindo a nível de sistema operacional
+* [cy.exec()](https://docs.cypress.io/api/commands/exec)
+
+#### Realizando leitura de arquivo
+* [cy.readfile()](https://docs.cypress.io/api/commands/readfile)
+
 ## Boas práticas
 
 ##### Otimizando Testes de GUI
