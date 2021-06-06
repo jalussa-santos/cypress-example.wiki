@@ -23,5 +23,5 @@ import '@percy/cypress';
 
 ## Comandos Cypress
 
-#### Identificando elemento com contains  
+#### Capturando snapshot  
 * [cy.percySnapshot()](https://docs.percy.io/docs/cypress#configuration)
