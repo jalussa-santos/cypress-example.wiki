@@ -4,6 +4,7 @@
 
 * [Aprendizados do nível básico](https://github.com/jalussa-santos/cypress-example/wiki/Aprendizados-do-n%C3%ADvel-b%C3%A1sico)
 * [Aprendizados do nível intermediário](https://github.com/jalussa-santos/cypress-example/wiki/Aprendizados-do-n%C3%ADvel-intermedi%C3%A1rio)
+* [Aprendizados dos testes de regressão visual](https://github.com/jalussa-santos/cypress-example/wiki/Aprendizados-de-Testes-de-Regress%C3%A3o-Visual)
 * [Erros conhecidos](https://github.com/jalussa-santos/cypress-example/wiki/Erros-conhecidos)
 
 
@@ -13,4 +14,5 @@ Fontes utilizadas:
 * [UDEMY - Testes automatizados com cypress básico](https://www.udemy.com/course/testes-automatizados-com-cypress-basico)
 * [CYPRESS - Docs](https://docs.cypress.io/)
 * [UDEMY - Testes automatizados com cypress intermediário](https://www.udemy.com/course/testes-automatizados-com-cypress-intermediario)
+* [UDEMY - Testes de regressão Visual com Cypress e Percy](https://www.udemy.com/course/testes-automatizados-com-cypress-e-percy-basico/)
 
