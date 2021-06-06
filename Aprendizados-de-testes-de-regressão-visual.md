@@ -18,6 +18,9 @@ npm install --save-dev @percy/cli @percy/cypress
 ```
 import '@percy/cypress';
 ```
+* Para finalizar a integração do percy com cypress, é necessário criar uma conta no [Percy.io](https://percy.io/) vinculado a uma conta do [BrowserStack](https://www.browserstack.com/)
+* Posteriormente, é necessário, criar um projeto no [Percy.io](https://percy.io/) e utilizar o token gerado para setar o ```PERCY_TOKEN``` nas variáveis de ambiente do sistema operacional
+* A versão free do percy, possibilita tirar 5000 mil snapshots ao mês
 * Veja mais sobre em [Percy Docs](https://docs.percy.io/docs)
 * Veja mais sobre em [Percy com Cypress Docs](https://docs.percy.io/docs/cypress)
 
