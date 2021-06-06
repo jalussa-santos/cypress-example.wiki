@@ -4,7 +4,7 @@
 
 * [Aprendizados do nível básico](https://github.com/jalussa-santos/cypress-example/wiki/Aprendizados-do-n%C3%ADvel-b%C3%A1sico)
 * [Aprendizados do nível intermediário](https://github.com/jalussa-santos/cypress-example/wiki/Aprendizados-do-n%C3%ADvel-intermedi%C3%A1rio)
-* [Aprendizados dos testes de regressão visual](https://github.com/jalussa-santos/cypress-example/wiki/Aprendizados-de-Testes-de-Regress%C3%A3o-Visual)
+* [Aprendizados de testes de regressão visual](https://github.com/jalussa-santos/cypress-example/wiki/Aprendizados-de-testes-de-regress%C3%A3o-visual)
 * [Erros conhecidos](https://github.com/jalussa-santos/cypress-example/wiki/Erros-conhecidos)
 
 
