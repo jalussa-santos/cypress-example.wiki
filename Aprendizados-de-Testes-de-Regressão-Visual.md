@@ -1,0 +1,13 @@
+# Aprendizados relacionados ao [projeto de testes de regressão visual(https://github.com/jalussa-santos/cypress-example/projects/3)
+
+## Instalação e Setup inicial
+
+#### Tecnologias para execução:
+
+##### - Todas as [tecnologias do nível básico](https://github.com/jalussa-santos/cypress-example/wiki/Aprendizados-do-n%C3%ADvel-b%C3%A1sico#tecnologias-para-execu%C3%A7%C3%A3o-do-cypress)
+
+##### - Percy
+> ##### Percy é uma plataforma de análise e teste visual tudo-em-um. Percy lida com tudo, desde capturar e renderizar screenshots, até detectar e notificar sua equipe sobre mudanças visuais.
+
+* Veja mais sobre em [Percy Docs](https://docs.percy.io/docs)
+* Veja mais sobre em [Percy com Cypress Docs](https://docs.percy.io/docs/cypress)
