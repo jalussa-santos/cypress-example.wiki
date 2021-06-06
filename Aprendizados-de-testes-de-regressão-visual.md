@@ -13,5 +13,10 @@
 ```
 npm install --save-dev @percy/cli @percy/cypress
 ```
+* Para adicionar instantaneamente o Percy aos seus testes Cypress, você precisará primeiro importar o pacote para o seu arquivo: ``` @percy/cypress cypress/support/index.js ```
+
+```
+import '@percy/cypress';
+```
 * Veja mais sobre em [Percy Docs](https://docs.percy.io/docs)
 * Veja mais sobre em [Percy com Cypress Docs](https://docs.percy.io/docs/cypress)
