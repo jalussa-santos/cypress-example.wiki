@@ -20,3 +20,8 @@ import '@percy/cypress';
 ```
 * Veja mais sobre em [Percy Docs](https://docs.percy.io/docs)
 * Veja mais sobre em [Percy com Cypress Docs](https://docs.percy.io/docs/cypress)
+
+## Comandos Cypress
+
+#### Identificando elemento com contains  
+* [cy.percySnapshot()](https://docs.percy.io/docs/cypress#configuration)
