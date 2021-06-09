@@ -28,3 +28,5 @@ import '@percy/cypress';
 
 #### Capturando snapshot  
 * [cy.percySnapshot()](https://docs.percy.io/docs/cypress#configuration)
+    * [Dinamicidade com percyCSS](https://docs.percy.io/docs/percy-specific-css) para assumir o controle da renderização para fazer o que você quiser - ignorar regiões, estabilizar elementos dinâmicos, etc.
+    * [Outras opções](https://docs.percy.io/docs/cli-configuration#per-snapshot-configuration) que podem ser utilizadas como parâmetro no percySnapshot
