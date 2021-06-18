@@ -59,5 +59,5 @@ import '@percy/cypress';
     * Incluir em ```script``` do arquivo ```package.json```, a linha de comando para execução do teste, como por exemplo:
      
     ```
-     percy exec -- cypress run --spec cypress/integration/exemploTesteRegressaoVisualPercy/ticketBox.spec.js"
+     percy exec -- cypress run 
     ```
