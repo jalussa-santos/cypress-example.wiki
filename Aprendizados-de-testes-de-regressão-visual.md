@@ -1,4 +1,4 @@
-# Aprendizados relacionados ao [projeto de testes de regressão visual](https://github.com/jalussa-santos/cypress-example/projects/3)
+# Aprendizados relacionados ao [projeto de testes de regressão visual com Percy](https://github.com/jalussa-santos/cypress-example/projects/3)
 
 ## Instalação e Setup inicial
 
