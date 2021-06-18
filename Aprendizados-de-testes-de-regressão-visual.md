@@ -23,10 +23,6 @@ import '@percy/cypress';
     * Criar um novo projeto no [Percy.io](https://percy.io/)
     * Acessar a opção ```Configurações do projeto```, copiar o token gerado para setar o ```PERCY_TOKEN``` como variável de ambiente do sistema operacional
 
-* Para realizar a integração do percy com o Github, é necessário:
-    * Acessar a opção ```Integrações```, em ```Vincule um repositório```, selecione o ```Github``` e clique em ```Instale o aplicativo Github```, você será direcionado para tela de configurações do seu github, selecione o seu repositório e clique em ```Instalar```
-    * Ainda em  ```Integrações``` selecione o repositório do github para vincular ao seu projeto percy
-
 * A versão free do percy, possibilita tirar 5000 mil snapshots ao mês
 * Veja mais sobre em [Percy Docs](https://docs.percy.io/docs)
 * Veja mais sobre em [Percy com Cypress Docs](https://docs.percy.io/docs/cypress)
