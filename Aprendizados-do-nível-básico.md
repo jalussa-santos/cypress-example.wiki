@@ -176,13 +176,13 @@ strategy:
            node-version: ${{ matrix.node-version }}
    ```
    
-   * Configuração para instalação das dependências configurados no ```package.json``` 
+   * Configuração para instalação das dependências, configurados em ```scripts``` do ```package.json```, durante a execução do job
    
    ```
        - run: npm install
    ```
    
-   * Configuração para execução dos testes
+   * Configuração para execução dos testes, configurados em ```scripts``` do ```package.json```, durante a execução do job
    
    ```   
        - run: npm run test
