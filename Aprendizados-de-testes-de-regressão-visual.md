@@ -13,13 +13,20 @@
 ```
 npm install --save-dev @percy/cli @percy/cypress
 ```
-* Para adicionar instantaneamente o Percy aos seus testes Cypress, você precisará primeiro importar o pacote para o seu arquivo: ``` @percy/cypress cypress/support/index.js ```
+* Para adicionar instantaneamente o Percy aos seus testes Cypress, você precisará primeiro importar o pacote ```@percy/cypress```  para o seu arquivo  ```cypress/support/index.js```
 
 ```
 import '@percy/cypress';
 ```
-* Para finalizar a integração do percy com cypress, é necessário criar uma conta no [Percy.io](https://percy.io/) vinculado a uma conta do [BrowserStack](https://www.browserstack.com/)
-* Posteriormente, é necessário, criar um projeto no [Percy.io](https://percy.io/) e utilizar o token gerado para setar o ```PERCY_TOKEN``` nas variáveis de ambiente do sistema operacional
+* Para realizar a integração do percy com cypress, é necessário:
+    * Criar uma conta no [Percy.io](https://percy.io/) vinculado a uma conta do [BrowserStack](https://www.browserstack.com/)
+    * Criar um novo projeto no [Percy.io](https://percy.io/)
+    * Acessar a opção ```Configurações do projeto```, copiar o token gerado para setar o ```PERCY_TOKEN``` como variável de ambiente do sistema operacional
+
+* Para realizar a integração do percy com o Github, é necessário:
+    * Acessar a opção ```Integrações```, em ```Vincule um repositório```, selecione o ```Github``` e clique em ```Instale o aplicativo Github```, você será direcionado para tela de configurações do seu github, selecione o seu repositório e clique em ```Instalar```
+    * Ainda em  ```Integrações``` selecione o repositório do github para vincular ao seu projeto percy
+
 * A versão free do percy, possibilita tirar 5000 mil snapshots ao mês
 * Veja mais sobre em [Percy Docs](https://docs.percy.io/docs)
 * Veja mais sobre em [Percy com Cypress Docs](https://docs.percy.io/docs/cypress)
@@ -30,3 +37,12 @@ import '@percy/cypress';
 * [cy.percySnapshot()](https://docs.percy.io/docs/cypress#configuration)
     * [Dinamicidade com percyCSS](https://docs.percy.io/docs/percy-specific-css) para assumir o controle da renderização para fazer o que você quiser - ignorar regiões, estabilizar elementos dinâmicos, etc.
     * [Outras opções](https://docs.percy.io/docs/cli-configuration#per-snapshot-configuration) que podem ser utilizadas como parâmetro no percySnapshot
+
+## Configurando a pipeline Github Actions
+
+#### Integração Percy - Github:
+
+* Para realizar a integração do percy com o Github, é necessário:
+    * Acessar a opção ```Integrações```, em ```Vincule um repositório```, selecione o ```Github``` e clique em ```Instale o aplicativo Github```, você será direcionado para tela de configurações do seu github, selecione o seu repositório e clique em ```Instalar```
+    * Ainda em  ```Integrações``` selecione o repositório do github para vincular ao seu projeto percy
+    * Acessar a opção ```Definições``` , em ```Segredos```, clicar em ```Novo segredo de repositório``` e em ```Nome``` informar  ```PERCY_TOKEN``` e em ```valor``` o token do projeto percy
