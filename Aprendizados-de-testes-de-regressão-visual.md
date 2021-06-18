@@ -59,5 +59,5 @@ import '@percy/cypress';
     * Incluir em ```script``` do arquivo ```package.json```, a linha de comando para execução do teste, como por exemplo:
      
     ```
-     percy exec -- cypress run --config baseUrl=https://ticket-box.s3.eu-central-1.amazonaws.com/index.html --spec cypress/integration/exemploTesteRegressaoVisualPercy/ticketBox.spec.js"
+     percy exec -- cypress run --spec cypress/integration/exemploTesteRegressaoVisualPercy/ticketBox.spec.js"
     ```
