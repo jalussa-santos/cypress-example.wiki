@@ -221,14 +221,14 @@ strategy:
      stage: e2e
    ```  
    
-   * Configuração para instalação das dependências configurados no ```package.json``` durante a execução do job
+   * Configuração para instalação das dependências, configurados no ```package.json```, durante a execução do job
    
    ```
    script:
     - npm install
    ```
    
-   * Configuração para execução dos testes durante a execução do job
+   * Configuração para execução dos testes, configurados em ```scripts``` do ```package.json```, durante a execução do job
    
    ```   
        - run: npm run test
