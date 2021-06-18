@@ -38,7 +38,7 @@ import '@percy/cypress';
     * [Dinamicidade com percyCSS](https://docs.percy.io/docs/percy-specific-css) para assumir o controle da renderização para fazer o que você quiser - ignorar regiões, estabilizar elementos dinâmicos, etc.
     * [Outras opções](https://docs.percy.io/docs/cli-configuration#per-snapshot-configuration) que podem ser utilizadas como parâmetro no percySnapshot
 
-## Configurando a pipeline Github Actions
+## Integração contínua
 
 #### Integração Percy - Github:
 
@@ -46,3 +46,18 @@ import '@percy/cypress';
     * Acessar a opção ```Integrações```, em ```Vincule um repositório```, selecione o ```Github``` e clique em ```Instale o aplicativo Github```, você será direcionado para tela de configurações do seu github, selecione o seu repositório e clique em ```Instalar```
     * Ainda em  ```Integrações``` selecione o repositório do github para vincular ao seu projeto percy
     * Acessar a opção ```Definições``` , em ```Segredos```, clicar em ```Novo segredo de repositório``` e em ```Nome``` informar  ```PERCY_TOKEN``` e em ```valor``` o token do projeto percy
+
+#### Configuração do yml para integração Percy - Cypress:
+
+* Para realizar a integração do percy com o GitHub Actions, é necessário:
+    * Ter um arquivo yml conforme exemplo: [Configurações Github Actions](https://github.com/jalussa-santos/cypress-example/wiki/Aprendizados-do-n%C3%ADvel-b%C3%A1sico#configura%C3%A7%C3%B5es-github-actions)
+    * Incluir no arquivo ```yml``` do ```workflow``` a chamada para execução do ```script``` configurado no ```package.json```, como por exemplo:
+     
+    ```
+     - run: npm run test:exemploTesteRegressaoVisualPercy
+    ```
+    * Incluir em ```script``` do arquivo ```package.json```, a linha de comando para execução do teste, como por exemplo:
+     
+    ```
+     percy exec -- cypress run --config baseUrl=https://ticket-box.s3.eu-central-1.amazonaws.com/index.html --spec cypress/integration/exemploTesteRegressaoVisualPercy/ticketBox.spec.js"
+    ```
