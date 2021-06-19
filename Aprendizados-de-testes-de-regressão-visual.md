@@ -22,7 +22,8 @@ import '@percy/cypress';
     * Criar uma conta no [Percy.io](https://percy.io/) vinculado a uma conta do [BrowserStack](https://www.browserstack.com/)
     * Criar um novo projeto no [Percy.io](https://percy.io/)
     * Acessar a opção ```Configurações do projeto```, copiar o token gerado para setar o ```PERCY_TOKEN``` como variável de ambiente do sistema operacional
-
+* Em ```Configurações do projeto```, configure o branch padrão que é usado como a construção de base para comparações, por padrão é recomendado usar a branch  ```master```. Veja mais em [Configurando o branch base padrão do projeto](https://docs.percy.io/docs/baseline-picking-logic#setting-the-projects-default-base-branch)    
+* O percy possibilita ativar e desativar navegadores, veja mais em [Teste visual entre navegadores](https://docs.percy.io/docs/cross-browser-visual-testing)
 * A versão free do percy, possibilita tirar 5000 mil snapshots ao mês
 * Veja mais sobre em [Percy Docs](https://docs.percy.io/docs)
 * Veja mais sobre em [Percy com Cypress Docs](https://docs.percy.io/docs/cypress)
