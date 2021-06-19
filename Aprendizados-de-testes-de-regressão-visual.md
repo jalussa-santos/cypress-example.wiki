@@ -36,17 +36,17 @@ import '@percy/cypress';
 
 ## Integração contínua
 
-#### Integração Percy - Github:
+#### Integração Percy - Github Actions:
 
 * Para realizar a integração do percy com o Github, é necessário:
     * Acessar a opção ```Integrações```, em ```Vincule um repositório```, selecione o ```Github``` e clique em ```Instale o aplicativo Github```, você será direcionado para tela de configurações do seu github, selecione o seu repositório e clique em ```Instalar```
     * Ainda em  ```Integrações``` selecione o repositório do github para vincular ao seu projeto percy
-    * Acessar a opção ```Definições``` , em ```Segredos```, clicar em ```Novo segredo de repositório``` e em ```Nome``` informar  ```PERCY_TOKEN``` e em ```valor``` o token do projeto percy
+    * Acessar a opção ```Definições``` , em ```Segredos```, clicar em ```Novo segredo de repositório```, em ```Nome``` informar  ```PERCY_TOKEN``` e em ```valor``` o token do projeto percy
 
-#### Configuração do yml para integração Percy - Cypress:
+#### Configuração do yml para integração Percy - Cypress no Github Actions:
 
 * Para realizar a integração do percy com o GitHub Actions, é necessário:
-    * Ter um arquivo yml conforme exemplo: [Configurações Github Actions](https://github.com/jalussa-santos/cypress-example/wiki/Aprendizados-do-n%C3%ADvel-b%C3%A1sico#configura%C3%A7%C3%B5es-github-actions)
+    * Ter um arquivo yml, conforme exemplo: [Configurações Github Actions](https://github.com/jalussa-santos/cypress-example/wiki/Aprendizados-do-n%C3%ADvel-b%C3%A1sico#configura%C3%A7%C3%B5es-github-actions)
     * Incluir no arquivo ```yml``` do ```workflow``` a chamada para execução do ```script``` configurado no ```package.json```, como por exemplo:
      
     ```
