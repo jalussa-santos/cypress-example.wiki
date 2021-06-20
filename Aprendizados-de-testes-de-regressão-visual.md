@@ -43,7 +43,9 @@ import '@percy/cypress';
     * Acessar a opção ```Integrações```, em ```Vincule um repositório```, selecione o ```Github``` e clique em ```Instale o aplicativo Github```, você será direcionado para tela de configurações do seu github, selecione o seu repositório e clique em ```Instalar```
     * Ainda em  ```Integrações``` selecione o repositório do github para vincular ao seu projeto percy
     * Acessar a opção ```Definições``` , em ```Segredos```, clicar em ```Novo segredo de repositório```, em ```Nome``` informar  ```PERCY_TOKEN``` e em ```valor``` o token do projeto percy
-* Veja mais em [Docs Percy - Github](https://docs.percy.io/docs/github-actions)
+* Veja mais em [Configurando variáveis ​​de ambiente](https://docs.percy.io/docs/github-actions)
+* Veja mais em [Instalando a integração do
+Percy com o GitHub](https://docs.percy.io/docs/github)
 
 #### Configuração do yml para integração Percy - Cypress no Github Actions:
 
