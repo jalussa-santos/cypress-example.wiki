@@ -22,7 +22,7 @@ import '@percy/cypress';
     * Criar uma conta no [Percy.io](https://percy.io/) vinculado a uma conta do [BrowserStack](https://www.browserstack.com/)
     * Criar um novo projeto no [Percy.io](https://percy.io/)
     * Acessar a opção ```Configurações do projeto```, copiar o token gerado para setar o ```PERCY_TOKEN``` como variável de ambiente do sistema operacional
-* Em ```Configurações do projeto```, configure o branch padrão que é usado como a construção de base para comparações, por padrão é recomendado usar a branch  ```master```. Veja mais em [Configurando o branch base padrão do projeto](https://docs.percy.io/docs/baseline-picking-logic#setting-the-projects-default-base-branch)    
+    * Em ```Configurações do projeto```, configure o branch padrão que é usado como a construção de base para comparações, por padrão é recomendado usar a branch  ```master```. Veja mais em [Configurando o branch base padrão do projeto](https://docs.percy.io/docs/baseline-picking-logic#setting-the-projects-default-base-branch)    
 * O percy possibilita ativar e desativar navegadores, veja mais em [Teste visual entre navegadores](https://docs.percy.io/docs/cross-browser-visual-testing)
 * A versão free do percy, possibilita tirar 5000 mil snapshots ao mês
 * Veja mais sobre [Teste Visual](https://docs.cypress.io/guides/tooling/visual-testing)
@@ -43,7 +43,7 @@ import '@percy/cypress';
 * Para realizar a integração do percy com o Github, é necessário:
     * Acessar a opção ```Integrações```, em ```Vincule um repositório```, selecione o ```Github``` e clique em ```Instale o aplicativo Github```, você será direcionado para tela de configurações do seu github, selecione o seu repositório e clique em ```Instalar```
     * Ainda em  ```Integrações``` selecione o repositório do github para vincular ao seu projeto percy
-    * Acessar a opção ```Definições``` , em ```Segredos```, clicar em ```Novo segredo de repositório```, em ```Nome``` informar  ```PERCY_TOKEN``` e em ```valor``` o token do projeto percy
+    * No Github, acessar a opção ```Definições``` , em ```Segredos```, clicar em ```Novo segredo de repositório```, em ```Nome``` informar  ```PERCY_TOKEN``` e em ```valor``` o token do projeto percy
 * Veja mais em [Configurando variáveis ​​de ambiente no Github](https://docs.percy.io/docs/github-actions)
 * Veja mais em [Instalando a integração do
 Percy com o GitHub](https://docs.percy.io/docs/github)
@@ -62,3 +62,15 @@ Percy com o GitHub](https://docs.percy.io/docs/github)
     ```
      percy exec -- cypress run 
     ```
+
+
+#### Integração Percy - Gitlab CI:
+
+* Para realizar a integração do percy com o Gitlab, é necessário:
+    * No Gitlab, acessar a opção ```Tokens de acesso```, em ```Nome``` informar  ```percy``` e clique em ```api``` e em ```read_user``` e clique em ```Criar token de acesso pessoal```
+    * No seu projeto Percy, acessar a opção ```Integrações```, em ```Vincule um repositório```, selecione o ```Gitlab``` e clique em ```Instale o aplicativo Gitlab```, informe o token de acesso pessoal do Gitlab e clique em ```Salvar```
+    * Ainda em  ```Integrações``` selecione o repositório do gitlab para vincular ao seu projeto percy e após clique em ```Salvar```
+    * No Gitlab, acessar a opção ```Definições``` , em ```CI/CD```, clicar em ```Expandir``` de Variáveis, em ```Nome``` informar  ```PERCY_TOKEN``` e em ```valor``` o token do projeto percy
+* Veja mais em [Configurando variáveis ​​de ambiente no Gitlab](https://docs.percy.io/docs/gitlab-ci)
+* Veja mais em [Integrando GitLab com Percy](https://docs.percy.io/docs/gitlab)
+
