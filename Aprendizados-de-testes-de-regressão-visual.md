@@ -74,3 +74,17 @@ Percy com o GitHub](https://docs.percy.io/docs/github)
 * Veja mais em [Configurando variáveis ​​de ambiente no Gitlab](https://docs.percy.io/docs/gitlab-ci)
 * Veja mais em [Integrando GitLab com Percy](https://docs.percy.io/docs/gitlab)
 
+#### Configuração do yml para integração Percy - Cypress no Gitlab CI:
+
+* Para realizar a integração do percy com o GitHub Actions, é necessário:
+    * Ter um arquivo yml, conforme exemplo: [Configurações Gitlab CI](https://github.com/jalussa-santos/cypress-example/wiki/Aprendizados-do-n%C3%ADvel-b%C3%A1sico#configura%C3%A7%C3%B5es-gitlab-ci)
+    * Incluir no arquivo ```yml``` a chamada para execução do ```script``` configurado no ```package.json```, como por exemplo:
+     
+    ```
+     - run: npm run test:exemploTesteRegressaoVisualPercy
+    ```
+    * Incluir em ```script``` do arquivo ```package.json```, a linha de comando para execução do teste, como por exemplo:
+     
+    ```
+     percy exec -- cypress run 
+    ```
