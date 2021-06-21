@@ -25,8 +25,9 @@ import '@percy/cypress';
 * Em ```Configurações do projeto```, configure o branch padrão que é usado como a construção de base para comparações, por padrão é recomendado usar a branch  ```master```. Veja mais em [Configurando o branch base padrão do projeto](https://docs.percy.io/docs/baseline-picking-logic#setting-the-projects-default-base-branch)    
 * O percy possibilita ativar e desativar navegadores, veja mais em [Teste visual entre navegadores](https://docs.percy.io/docs/cross-browser-visual-testing)
 * A versão free do percy, possibilita tirar 5000 mil snapshots ao mês
+* Veja mais sobre [Teste Visual](https://docs.cypress.io/guides/tooling/visual-testing)
 * Veja mais sobre em [Percy Docs](https://docs.percy.io/docs)
-* Veja mais sobre em [Percy com Cypress Docs](https://docs.percy.io/docs/cypress)
+* Veja mais sobre em [Integrando Percy com seus testes Cypress](https://docs.percy.io/docs/cypress)
 
 ## Comandos Cypress
 
