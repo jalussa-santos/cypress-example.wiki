@@ -88,3 +88,16 @@ Percy com o GitHub](https://docs.percy.io/docs/github)
     ```
      percy exec -- cypress run 
     ```
+
+# Aprendizados relacionados ao [projeto de testes de regressão visual com cypress plugin snapshots](https://github.com/jalussa-santos/cypress-example/projects/5)
+
+## Instalação e Setup inicial
+
+#### Tecnologias para execução:
+
+##### - Todas as [tecnologias do nível básico](https://github.com/jalussa-santos/cypress-example/wiki/Aprendizados-do-n%C3%ADvel-b%C3%A1sico#tecnologias-para-execu%C3%A7%C3%A3o-do-cypress)
+
+##### - Cypress plugin snapshots
+> ##### Cypress plugin snapshots é um plug-in para testes de instantâneo no Cypress.io. Mesma API do Jest, mas com interface gráfica para revisar e aprovar mudanças.
+
+* Veja mais em [Github - cypress-plugin-snapshots](https://github.com/meinaart/cypress-plugin-snapshots) o passo a passo para configurar o plugin
