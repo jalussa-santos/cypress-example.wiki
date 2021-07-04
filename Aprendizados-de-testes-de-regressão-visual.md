@@ -101,3 +101,10 @@ Percy com o GitHub](https://docs.percy.io/docs/github)
 > ##### Cypress plugin snapshots é um plug-in para testes de instantâneo no Cypress.io. Mesma API do Jest, mas com interface gráfica para revisar e aprovar mudanças.
 
 * Veja mais em [Github - cypress-plugin-snapshots](https://github.com/meinaart/cypress-plugin-snapshots) o passo a passo para configurar o plugin
+* Veja mais em [Teste de regressão visual com Cypress.io e cypress-image-snapshot](https://medium.com/norwich-node-user-group/visual-regression-testing-with-cypress-io-and-cypress-image-snapshot-99c520ccc595)
+
+# Comparativo entre os testes de regressão visual com Percy e testes de regressão visual com cypress plugin snapshots
+
+
+* Veja mais em [Cypress.io: Teste visual com plug-ins e Percy.io](https://www.youtube.com/watch?v=VTHdBUxunKc)
+
