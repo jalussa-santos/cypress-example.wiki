@@ -70,7 +70,7 @@ Percy com o GitHub](https://docs.percy.io/docs/github)
     * No Gitlab, acessar a opção ```Tokens de acesso```, em ```Nome``` informar  ```percy``` e clique em ```api``` e em ```read_user``` e clique em ```Criar token de acesso pessoal```
     * No seu projeto Percy, acessar a opção ```Integrações```, em ```Vincule um repositório```, selecione o ```Gitlab``` e clique em ```Instale o aplicativo Gitlab```, informe o token de acesso pessoal do Gitlab e clique em ```Salvar```
     * Ainda em  ```Integrações``` selecione o repositório do gitlab para vincular ao seu projeto percy e após clique em ```Salvar```
-    * No Gitlab, acessar a opção ```Definições``` , em ```CI/CD```, clicar em ```Expandir``` de Variáveis, em ```Nome``` informar  ```PERCY_TOKEN``` e em ```valor``` o token do projeto percy
+    * No Gitlab, acessar a opção ```Definições``` , em ```CI/CD```, clicar em ```Expandir``` de Variáveis, em ```Nome``` informar  ```PERCY_TOKEN```, em ```valor``` o token do projeto percy e marcar a opção ```Variável de máscara``` 
 * Veja mais em [Configurando variáveis ​​de ambiente no Gitlab](https://docs.percy.io/docs/gitlab-ci)
 * Veja mais em [Integrando GitLab com Percy](https://docs.percy.io/docs/gitlab)
 
