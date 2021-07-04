@@ -105,6 +105,16 @@ Percy com o GitHub](https://docs.percy.io/docs/github)
 
 # Comparativo entre os testes de regressão visual com Percy e testes de regressão visual com cypress plugin snapshots
 
+| _**Percy**_ |_**Cypress-plugin-snapshots**_| 
+| :-------------|:-------------|
+|Plataforma de análise e teste visual tudo-em-um|Plugin for snapshot tests in Cypress.io.Mesma API do Jest, mas com interface gráfica para revisar e aprovar mudanças.|
+|Instalação e configuração do projeto sem muitas linhas de código|Instalação e configuração do projeto com muitas linhas de código|
+| Ferramenta desenvolvida pela BrowserStack    |Ferramenta open source   |
+| Ferramenta considerada estável   |Ferramenta considerada instável, possui mais de 60 issues em seu projeto   |
+|Possibilita executar vários testes ao mesmo tempo     | Apresenta erros ao executar todos os testes ao mesmo tempo    |
+|Imagens salvas em um servidor externos para análise das mudanças|Imagens salvas dentro do projeto, gerando "arquivos desnecessários" para análise das mudanças|
+|Dashboard externo para analise das mudanças ao executar via Cypress Open   |Gera feedback dentro da interface do Cypress ao executar via Cypress Open |
+|Limitação de snapshots para a versão free  |Sem limitação de snapshots visto que trata-se de ferramenta open source|
 
 * Veja mais em [Cypress.io: Teste visual com plug-ins e Percy.io](https://www.youtube.com/watch?v=VTHdBUxunKc)
 
