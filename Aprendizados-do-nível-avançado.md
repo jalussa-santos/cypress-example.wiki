@@ -1,0 +1,42 @@
+# Aprendizados relacionados ao [projeto de nível avançado](https://github.com/jalussa-santos/cypress-example/projects/4)
+
+## Instalação e Setup inicial
+
+#### Tecnologias para execução:
+
+##### - Todas as [tecnologias do nível básico](https://github.com/jalussa-santos/cypress-example/wiki/Aprendizados-do-n%C3%ADvel-b%C3%A1sico#tecnologias-para-execu%C3%A7%C3%A3o-do-cypress)
+
+##### - Comandos Cypress localStorage
+> #####  Comandos Cypress localStorage é utilizado para acessar o `localStorage` do browser durante alguns dos testes. Permite que você use todos os métodos localStorage do navegador por meio de comandos Cypress e os preserve entre os testes. Também permite simular que localStorage está desabilitado no navegador.
+* Execute no terminal o comando para instalar a ferramenta
+```
+npm i --save-dev cypress-localstorage-commands
+```
+* Adicione esta linha ao seu projeto `cypress/support/commands.js`:
+```
+import "cypress-localstorage-commands"
+```
+* Veja mais em [Comandos Cypress localStorage](https://www.npmjs.com/package/cypress-localstorage-commands)
+
+##### - Standardjs
+> ##### Standardjs será utilizado para seguir um estilo de codificação padrão (tal como o uso de aspas simples em vez de aspas duplas, indentação com 2 espaços, final de linha sem ponto-e-vírgula, etc.)
+
+* Execute no terminal o comando para instalar a ferramenta
+```
+npm install standard --save-dev
+```
+* Execute o programa local com o comando 
+```
+npx standard
+```
+* Veja mais em [Estilo Padrão JavaScript](https://standardjs.com/)
+
+
+##### - Faker
+> ##### Faker é uma biblioteca que possibilita a geração de uma grande quantidade de dados falsos nos testes de front-end e nos testes de back-end.
+
+* Execute no terminal o comando para instalar a biblioteca faker
+```
+npm i faker -D
+```
+* Veja mais sobre a [biblioteca faker](https://www.npmjs.com/package/faker)
