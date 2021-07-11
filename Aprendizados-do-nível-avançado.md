@@ -40,3 +40,32 @@ npx standard
 npm i faker -D
 ```
 * Veja mais sobre a [biblioteca faker](https://www.npmjs.com/package/faker)
+
+## Comandos Cypress
+
+#### Interceptando spy e stub solicitações e respostas de rede  
+* [cy.intercept()](https://docs.cypress.io/api/commands/intercept)
+* Veja mais em [Como aguardar uma requisição acabar antes de seguir adiante com Cypress](https://talkingabouttesting.com/2021/02/12/como-aguardar-um-requisicao-acabar-antes-de-seguir-adiante-com-cypress/)
+
+## Análise de código
+
+#### Para fazer a análise estática do código para garantir que o estilo de codificação definido está sendo seguido, é necessário: 
+* Ter seguida a instalação do [standardjs](https://github.com/jalussa-santos/cypress-example/wiki/Aprendizados-do-n%C3%ADvel-avan%C3%A7ado/_edit#--standardjs) no projeto
+* Você também pode, configurar em seu arquivo `package.json` no bloco `scripts`, a linha de comando:
+```
+"lint": "npx standard",
+```
+* E executá-la em seu terminal com o comando `npm run lint`
+
+#### Para corrigir automaticamente o código, com base na análise estática do código, é necessário:
+* Executar em seu terminal o comando: 
+```
+npx standard --fix
+```
+
+* Você também pode, configurar em seu arquivo `package.json` no bloco `scripts`, a linha de comando:
+```
+"lint:fix": "npx standard --fix",
+```
+* E executá-la em seu terminal com o comando `npm run lint:fix`
+
