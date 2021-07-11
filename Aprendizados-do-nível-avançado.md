@@ -57,12 +57,12 @@ npm i faker -D
 ```
 * E executá-la em seu terminal com o comando `npm run lint`
 
-#### Para corrigir automaticamente o código, com base na análise estática do código, é necessário:
-* Executar em seu terminal o comando: 
+#### Para corrigir automaticamente o código, com base na análise estática, é necessário:
+* Executar em seu terminal o comando:
 ```
 npx standard --fix
 ```
-
+* A correção será aplicada em todos os arquivos `.js` do projeto
 * Você também pode, configurar em seu arquivo `package.json` no bloco `scripts`, a linha de comando:
 ```
 "lint:fix": "npx standard --fix",
