@@ -11,9 +11,10 @@
 
 Fontes utilizadas:
 
-* [TAU - Cypress tutorial](https://testautomationu.applitools.com/cypress-tutorial/)
 * [UDEMY - Testes automatizados com cypress básico](https://www.udemy.com/course/testes-automatizados-com-cypress-basico)
-* [CYPRESS - Docs](https://docs.cypress.io/)
 * [UDEMY - Testes automatizados com cypress intermediário](https://www.udemy.com/course/testes-automatizados-com-cypress-intermediario)
+* [UDEMY - Testes automatizados com cypress avançado](https://www.udemy.com/course/testes-automatizados-com-cypress-avancado)
 * [UDEMY - Testes de regressão Visual com Cypress e Percy](https://www.udemy.com/course/testes-automatizados-com-cypress-e-percy-basico/)
+* [CYPRESS - Docs](https://docs.cypress.io/)
+* [TAU - Cypress tutorial](https://testautomationu.applitools.com/cypress-tutorial/)
 
