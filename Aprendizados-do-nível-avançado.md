@@ -47,6 +47,11 @@ npm i faker -D
 * [cy.intercept()](https://docs.cypress.io/api/commands/intercept)
 * Veja mais em [Como aguardar uma requisição acabar antes de seguir adiante com Cypress](https://talkingabouttesting.com/2021/02/12/como-aguardar-um-requisicao-acabar-antes-de-seguir-adiante-com-cypress/)
 
+#### Repetindo um teste/função `n` vezes
+* [Cypress._](https://docs.cypress.io/api/utilities/_): O Cypress inclui automaticamente o lodash e o expõe como `Cypress._`
+* [_.times](https://lodash.com/docs/2.4.2#times): recebe como argumentos o número de iterações e uma função para executar n vezes e retorna uma matriz dos resultados. Muito útil ao criar dados de teste dinâmicos.
+* Veja mais em [Lodash](https://lodash.com/) e em [10 funções Lodash que todos devem saber](https://medium.com/voobans-tech-stories/10-lodash-functions-everyone-should-know-334b372aec5d)
+
 ## Análise de código
 
 #### Para fazer a análise estática do código para garantir que o estilo de codificação definido está sendo seguido, é necessário: 
