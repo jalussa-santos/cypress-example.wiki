@@ -43,7 +43,7 @@ npm i faker -D
 
 ## Comandos Cypress
 
-#### Interceptando spy e stub solicitações e respostas de rede  
+#### Interceptando solicitações e respostas de rede  
 * [cy.intercept()](https://docs.cypress.io/api/commands/intercept)
 * Veja mais em [Como aguardar uma requisição acabar antes de seguir adiante com Cypress](https://talkingabouttesting.com/2021/02/12/como-aguardar-um-requisicao-acabar-antes-de-seguir-adiante-com-cypress/)
 
