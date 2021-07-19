@@ -47,6 +47,8 @@ npm i faker -D
 * [cy.intercept()](https://docs.cypress.io/api/commands/intercept)
 * Veja mais em [Como aguardar uma requisição acabar antes de seguir adiante com Cypress](https://talkingabouttesting.com/2021/02/12/como-aguardar-um-requisicao-acabar-antes-de-seguir-adiante-com-cypress/)
 * Veja mais em [Como simular erros com Cypress](https://talkingabouttesting.com/2021/02/25/como-simular-erros-com-cypress/)
+* Veja mais em [Como interceptar e mockar a resposta de uma requisição HTTP com Cypress](https://talkingabouttesting.com/2021/02/15/como-interceptar-e-mockar-a-resposta-de-uma-requisicao-http-com-cypress/)
+* Veja mais em [Como utilizar fixtures com Cypress para isolar os testes do frontend](https://talkingabouttesting.com/2021/02/16/como-utilizar-fixtures-com-cypress-para-isolar-os-testes-do-frontend/)
 
 #### Repetindo um teste/função `n` vezes
 * [Cypress._](https://docs.cypress.io/api/utilities/_): O Cypress inclui automaticamente o lodash e o expõe como `Cypress._`
