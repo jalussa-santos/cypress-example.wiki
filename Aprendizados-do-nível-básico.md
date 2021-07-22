@@ -84,7 +84,8 @@ npm install cypress --dev
 * [cy.get()](https://docs.cypress.io/api/commands/get) - Obtém o elemento
 * [.as()](https://docs.cypress.io/api/commands/as) - Criar alias para não duplicar código
 * [.should()](https://docs.cypress.io/api/commands/should) - Criar afirmação
-* Mais sobre [assertions](https://docs.cypress.io/guides/references/assertions#Common-Assertions)
+* Veja mais sobre [assertions](https://docs.cypress.io/guides/references/assertions#Common-Assertions)
+* Veja mais sobre a boa prática na escrita de testes para garantir que elementos estão visíveis, antes de interagir com eles em [Como preencher e submeter formulários com Cypress](https://talkingabouttesting.com/2021/02/05/como-preencher-e-submeter-formularios-com-cypress/)
 
 #### Limpar valor do campo
 * [cy.get()](https://docs.cypress.io/api/commands/get) - Obtém o elemento
