@@ -63,7 +63,7 @@ npm i faker -D
 
 #### Lendo o localStorage do navegador
 * [cy.getLocalStorage()](https://www.npmjs.com/package/cypress-localstorage-commands)
-* Ver mais em [Como ler o localStorage do navegador com Cypress](https://talkingabouttesting.com/2021/03/02/como-ler-o-localstorage-do-navegador-com-cypress/)
+* Veja mais em [Como ler o localStorage do navegador com Cypress](https://talkingabouttesting.com/2021/03/02/como-ler-o-localstorage-do-navegador-com-cypress/)
 
 ## Comandos Mocha
 
