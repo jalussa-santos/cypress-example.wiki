@@ -61,6 +61,9 @@ npm i faker -D
 #### Selecionando elementos de forma mais específica
 * [.within()](https://docs.cypress.io/api/commands/within)
 
+#### Lendo o localStorage do navegador
+* [cy.getLocalStorage()](https://www.npmjs.com/package/cypress-localstorage-commands)
+
 ## Comandos Mocha
 
 #### Testes inclusivos
