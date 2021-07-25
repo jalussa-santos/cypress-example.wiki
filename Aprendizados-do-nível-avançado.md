@@ -58,6 +58,9 @@ npm i faker -D
 * [_.times](https://lodash.com/docs/2.4.2#times): recebe como argumentos o número de iterações e uma função para executar n vezes e retorna uma matriz dos resultados. Muito útil ao criar dados de teste dinâmicos.
 * Veja mais em [Lodash](https://lodash.com/) e em [10 funções Lodash que todos devem saber](https://medium.com/voobans-tech-stories/10-lodash-functions-everyone-should-know-334b372aec5d)
 
+#### Selecionando elementos de forma mais específica
+* [.within()](https://docs.cypress.io/api/commands/within)
+
 ## Comandos Mocha
 
 #### Testes inclusivos
