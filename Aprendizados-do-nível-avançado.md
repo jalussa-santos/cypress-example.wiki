@@ -53,6 +53,9 @@ npm i faker -D
 * [fixture no objeto cy.intercept()](https://docs.cypress.io/api/commands/fixture#Using-the-fixture-StaticResponse-property)
 * Veja mais em [Como utilizar fixtures com Cypress para isolar os testes do frontend](https://talkingabouttesting.com/2021/02/16/como-utilizar-fixtures-com-cypress-para-isolar-os-testes-do-frontend/)
 
+#### Usando delay ao interceptar solicitações e respostas
+* delay no objeto cy.intercept(), veja [como simular a demora em uma requisição com Cypress](https://talkingabouttesting.com/2021/02/26/como-simular-a-demora-em-uma-requisicao-com-cypress/)
+
 #### Repetindo um teste/função `n` vezes
 * [Cypress._](https://docs.cypress.io/api/utilities/_): O Cypress inclui automaticamente o lodash e o expõe como `Cypress._`
 * [_.times](https://lodash.com/docs/2.4.2#times): recebe como argumentos o número de iterações e uma função para executar n vezes e retorna uma matriz dos resultados. Muito útil ao criar dados de teste dinâmicos.
