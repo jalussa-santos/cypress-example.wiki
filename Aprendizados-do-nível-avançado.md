@@ -48,6 +48,7 @@ npm i faker -D
 * Veja mais em [Como aguardar uma requisição acabar antes de seguir adiante com Cypress](https://talkingabouttesting.com/2021/02/12/como-aguardar-um-requisicao-acabar-antes-de-seguir-adiante-com-cypress/)
 * Veja mais em [Como simular erros com Cypress](https://talkingabouttesting.com/2021/02/25/como-simular-erros-com-cypress/)
 * Veja mais em [Como interceptar e mockar a resposta de uma requisição HTTP com Cypress](https://talkingabouttesting.com/2021/02/15/como-interceptar-e-mockar-a-resposta-de-uma-requisicao-http-com-cypress/)
+* Veja mais em [Como testar que o cache funciona em um teste escrito com Cypress](https://talkingabouttesting.com/2021/05/05/como-testar-que-o-chache-funciona-em-um-teste-escrito-com-cypress/)
 
 #### Usando fixture ao interceptar solicitações e respostas
 * [fixture no objeto cy.intercept()](https://docs.cypress.io/api/commands/fixture#Using-the-fixture-StaticResponse-property)
